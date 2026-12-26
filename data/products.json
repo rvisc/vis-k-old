@@ -1404,5 +1404,243 @@
         }
       ]
     }
+  },
+  {
+    "folder": "BassTrainer",
+    "name": "BassTrainer",
+    "page": "https://rvisc.github.io/basstrainer/",
+    "store": "https://apps.microsoft.com/detail/9MTNDCG9MQX0",
+    "translations": {
+      "it": {
+        "short": "Separa il basso dai tuoi brani, ne scrive lo spartito e lo suona a tempo con la musica.",
+        "full": "Imparare una linea di basso a orecchio richiede tempo, e lo spartito giusto spesso non si trova. BassTrainer parte da un file audio che hai già: ascolta il brano, separa il basso dagli altri strumenti e ne scrive lo spartito, in pentagramma e tablatura. Poi lo fa scorrere a tempo con la musica.\n\nIMPORTA I TUOI BRANI\nTrascina un file o un'intera cartella: mp3, wav, flac, m4a, aac, ogg, opus e wma. L'analisi usa modelli di intelligenza artificiale che funzionano sul tuo PC. I brani restano in un elenco con ricerca, filtri e ordinamento, e i file originali non vengono mai modificati.\n\nESERCITATI\nAscolta il brano completo, senza basso, solo il basso, oppure con le note dello spartito suonate dal programma. Rallenta fino al 40% senza cambiare la tonalità, ripeti le battute difficili e attiva il metronomo, che segue il tempo vero del brano.\n\nCORREGGI E STAMPA\nL'analisi non è infallibile: le note meno sicure sono in arancione. Le correggi trascinandole sul pentagramma o sulla tablatura, e riascolti subito la battuta. Poi stampi lo spartito o lo salvi in PDF.\n\nANCHE SUL TELEFONO\nCon l'app gratuita per Android, facoltativa e disponibile nel sito del programma, porti con te i brani preparati sul PC, con lo spartito e gli strumenti di esercizio.\n\nTUTTO RESTA SUL TUO PC\nNessun account, nessuna pubblicità, nessuna telemetria. Il programma non si collega a Internet: brani, spartiti e correzioni restano nella cartella Documenti.\n\nCHE COSA NON FA\nRiconosce una nota alla volta: gli accordi di basso, lo slap, gli slide e le note mute non vengono scritti. L'accordatura è quella normale a quattro corde (Mi, La, Re, Sol). Il risultato dipende dal brano: controllalo prima di farci affidamento. BassTrainer non contiene brani: usa solo registrazioni che hai il diritto di usare.\n\nCHE COSA SERVE\nWindows 10 (versione 1809) o Windows 11 a 64 bit e circa 8 GB liberi sul disco. Una scheda video NVIDIA recente con almeno 4 GB di memoria rende l'analisi molto più veloce, di solito pochi minuti per brano; senza, un brano può richiedere anche mezz'ora o più.\n\n- Separa il basso dagli altri strumenti di un brano.\n- Scrive lo spartito in pentagramma e tablatura.\n- Lo spartito scorre a tempo con la musica.\n- Togli il basso e suonaci sopra, oppure ascolta solo il basso.\n- Velocità dal 40% al 120% senza cambiare tonalità.\n- Ripetizione delle battute che scegli.\n- Metronomo che segue il tempo vero del brano.\n- Correzione delle note con mouse e tastiera, con riascolto immediato.\n- Note incerte in arancione.\n- Stampa e salvataggio in PDF.\n- Importazione di intere cartelle.\n- Elenco con ricerca, filtri e ordinamento.\n- App gratuita per Android per portare i brani con te.\n- Funziona senza Internet, senza account, senza telemetria.\n- Interfaccia e guida in otto lingue.\n- Aggiornamenti di sicurezza per 5 anni dall'uscita di questa versione."
+      },
+      "en": {
+        "short": "Separates the bass from your songs, writes its sheet music and plays it in time with the music.",
+        "full": "Learning a bass line by ear takes time, and the right sheet music is often nowhere to be found. BassTrainer starts from an audio file you already have: it listens to the song, separates the bass from the other instruments and writes its sheet music, in staff notation and tablature. Then it scrolls it in time with the music.\n\nIMPORT YOUR SONGS\nDrag in a file or a whole folder: mp3, wav, flac, m4a, aac, ogg, opus and wma. The analysis uses artificial intelligence models that run on your PC. Songs stay in a list with search, filters and sorting, and the original files are never modified.\n\nPRACTISE\nListen to the full song, without bass, bass only, or with the notes of the score played by the program. Slow down to 40% without changing the key, repeat the difficult bars and turn on the metronome, which follows the real tempo of the song.\n\nCORRECT AND PRINT\nThe analysis is not infallible: the least certain notes are shown in orange. Correct them by dragging them on the staff or on the tablature, and listen to the bar again right away. Then print the score or save it as a PDF.\n\nON YOUR PHONE TOO\nWith the free Android app, optional and available on the program's website, you can take the songs prepared on your PC with you, with the score and the practice tools.\n\nEVERYTHING STAYS ON YOUR PC\nNo account, no advertising, no telemetry. The program does not connect to the Internet: songs, scores and corrections stay in your Documents folder.\n\nWHAT IT DOES NOT DO\nIt recognises one note at a time: bass chords, slap, slides and muted notes are not written. The tuning is standard four-string (E, A, D, G). The result depends on the song: check it before relying on it. BassTrainer contains no songs: use only recordings you are entitled to use.\n\nWHAT YOU NEED\n64-bit Windows 10 (version 1809) or Windows 11 and about 8 GB of free disk space. A recent NVIDIA graphics card with at least 4 GB of memory makes the analysis much faster, usually a few minutes per song; without one, a song can take half an hour or more.\n\n- Separates the bass from the other instruments of a song.\n- Writes the score in staff notation and tablature.\n- The score scrolls in time with the music.\n- Remove the bass and play along, or listen to the bass only.\n- Speed from 40% to 120% without changing the key.\n- Repeats the bars you choose.\n- Metronome that follows the real tempo of the song.\n- Correct notes with mouse and keyboard, and listen again at once.\n- Uncertain notes in orange.\n- Print or save as PDF.\n- Import whole folders.\n- List with search, filters and sorting.\n- Free Android app to take your songs with you.\n- Works without Internet, without an account, without telemetry.\n- Interface and guide in eight languages.\n- Security updates for 5 years from the release of this version."
+      },
+      "es": {
+        "short": "Separa el bajo de tus canciones, escribe su partitura y la toca a tiempo con la música.",
+        "full": "Aprender una línea de bajo de oído lleva tiempo, y muchas veces no se encuentra la partitura adecuada. BassTrainer parte de un archivo de audio que ya tienes: escucha la canción, separa el bajo de los demás instrumentos y escribe su partitura, en pentagrama y tablatura. Luego la hace avanzar a tiempo con la música.\n\nIMPORTA TUS CANCIONES\nArrastra un archivo o una carpeta entera: mp3, wav, flac, m4a, aac, ogg, opus y wma. El análisis usa modelos de inteligencia artificial que funcionan en tu PC. Las canciones quedan en una lista con búsqueda, filtros y orden, y los archivos originales nunca se modifican.\n\nPRACTICA\nEscucha la canción completa, sin bajo, solo el bajo, o con las notas de la partitura tocadas por el programa. Ralentiza hasta el 40 % sin cambiar la tonalidad, repite los compases difíciles y activa el metrónomo, que sigue el tempo real de la canción.\n\nCORRIGE E IMPRIME\nEl análisis no es infalible: las notas menos seguras aparecen en naranja. Corrígelas arrastrándolas en el pentagrama o en la tablatura y vuelve a escuchar el compás al momento. Después imprime la partitura o guárdala en PDF.\n\nTAMBIÉN EN EL TELÉFONO\nCon la app gratuita para Android, opcional y disponible en el sitio del programa, llevas contigo las canciones preparadas en el PC, con la partitura y las herramientas de práctica.\n\nTODO SE QUEDA EN TU PC\nSin cuenta, sin publicidad, sin telemetría. El programa no se conecta a Internet: canciones, partituras y correcciones se quedan en tu carpeta Documentos.\n\nQUÉ NO HACE\nReconoce una nota a la vez: los acordes de bajo, el slap, los slides y las notas muertas no se escriben. La afinación es la normal de cuatro cuerdas (Mi, La, Re, Sol). El resultado depende de la canción: compruébalo antes de confiar en él. BassTrainer no contiene canciones: usa solo grabaciones que tengas derecho a utilizar.\n\nQUÉ NECESITAS\nWindows 10 (versión 1809) o Windows 11 de 64 bits y unos 8 GB libres en el disco. Una tarjeta gráfica NVIDIA reciente con al menos 4 GB de memoria hace el análisis mucho más rápido, normalmente unos minutos por canción; sin ella, una canción puede requerir media hora o más.\n\n- Separa el bajo de los demás instrumentos de una canción.\n- Escribe la partitura en pentagrama y tablatura.\n- La partitura avanza a tiempo con la música.\n- Quita el bajo y toca encima, o escucha solo el bajo.\n- Velocidad del 40 % al 120 % sin cambiar la tonalidad.\n- Repetición de los compases que elijas.\n- Metrónomo que sigue el tempo real de la canción.\n- Corrección de notas con ratón y teclado, con escucha inmediata.\n- Notas dudosas en naranja.\n- Impresión y guardado en PDF.\n- Importación de carpetas enteras.\n- Lista con búsqueda, filtros y orden.\n- App gratuita para Android para llevar tus canciones contigo.\n- Funciona sin Internet, sin cuenta, sin telemetría.\n- Interfaz y guía en ocho idiomas.\n- Actualizaciones de seguridad durante 5 años desde la salida de esta versión."
+      },
+      "fr": {
+        "short": "Sépare la basse de vos morceaux, en écrit la partition et la joue en rythme avec la musique.",
+        "full": "Apprendre une ligne de basse à l'oreille prend du temps, et la bonne partition est souvent introuvable. BassTrainer part d'un fichier audio que vous avez déjà : il écoute le morceau, sépare la basse des autres instruments et en écrit la partition, en portée et en tablature. Puis il la fait défiler en rythme avec la musique.\n\nIMPORTEZ VOS MORCEAUX\nFaites glisser un fichier ou un dossier entier : mp3, wav, flac, m4a, aac, ogg, opus et wma. L'analyse utilise des modèles d'intelligence artificielle qui fonctionnent sur votre PC. Les morceaux restent dans une liste avec recherche, filtres et tri, et les fichiers d'origine ne sont jamais modifiés.\n\nEXERCEZ-VOUS\nÉcoutez le morceau complet, sans la basse, la basse seule, ou avec les notes de la partition jouées par le programme. Ralentissez jusqu'à 40 % sans changer la tonalité, répétez les mesures difficiles et activez le métronome, qui suit le vrai tempo du morceau.\n\nCORRIGEZ ET IMPRIMEZ\nL'analyse n'est pas infaillible : les notes les moins sûres sont en orange. Corrigez-les en les faisant glisser sur la portée ou la tablature, et réécoutez aussitôt la mesure. Imprimez ensuite la partition ou enregistrez-la en PDF.\n\nAUSSI SUR LE TÉLÉPHONE\nAvec l'application gratuite pour Android, facultative et disponible sur le site du programme, emportez les morceaux préparés sur le PC, avec la partition et les outils d'exercice.\n\nTOUT RESTE SUR VOTRE PC\nAucun compte, aucune publicité, aucune télémétrie. Le programme ne se connecte pas à Internet : morceaux, partitions et corrections restent dans votre dossier Documents.\n\nCE QU'IL NE FAIT PAS\nIl reconnaît une note à la fois : les accords de basse, le slap, les slides et les notes étouffées ne sont pas écrits. L'accordage est l'accordage standard à quatre cordes (Mi, La, Ré, Sol). Le résultat dépend du morceau : vérifiez-le avant de vous y fier. BassTrainer ne contient pas de morceaux : n'utilisez que des enregistrements que vous avez le droit d'utiliser.\n\nCE QU'IL FAUT\nWindows 10 (version 1809) ou Windows 11 en 64 bits et environ 8 Go libres sur le disque. Une carte graphique NVIDIA récente avec au moins 4 Go de mémoire rend l'analyse beaucoup plus rapide, en général quelques minutes par morceau ; sans elle, un morceau peut demander une demi-heure ou plus.\n\n- Sépare la basse des autres instruments d'un morceau.\n- Écrit la partition en portée et en tablature.\n- La partition défile en rythme avec la musique.\n- Enlevez la basse et jouez par-dessus, ou écoutez la basse seule.\n- Vitesse de 40 % à 120 % sans changer la tonalité.\n- Répétition des mesures que vous choisissez.\n- Métronome qui suit le vrai tempo du morceau.\n- Correction des notes à la souris et au clavier, avec réécoute immédiate.\n- Notes incertaines en orange.\n- Impression et enregistrement en PDF.\n- Importation de dossiers entiers.\n- Liste avec recherche, filtres et tri.\n- Application gratuite pour Android pour emporter vos morceaux.\n- Fonctionne sans Internet, sans compte, sans télémétrie.\n- Interface et guide en huit langues.\n- Mises à jour de sécurité pendant 5 ans à compter de la sortie de cette version."
+      },
+      "de": {
+        "short": "Trennt den Bass aus deinen Songs, schreibt die Noten und spielt sie im Takt zur Musik.",
+        "full": "Eine Basslinie nach Gehör zu lernen kostet Zeit, und die passenden Noten sind oft nicht zu finden. BassTrainer geht von einer Audiodatei aus, die du schon hast: Es hört den Song, trennt den Bass von den anderen Instrumenten und schreibt die Noten, als Notenzeile und Tabulatur. Dann lässt es sie im Takt zur Musik laufen.\n\nIMPORTIERE DEINE SONGS\nZiehe eine Datei oder einen ganzen Ordner in das Fenster: mp3, wav, flac, m4a, aac, ogg, opus und wma. Die Analyse verwendet KI-Modelle, die auf deinem PC laufen. Die Songs bleiben in einer Liste mit Suche, Filtern und Sortierung, und die Originaldateien werden nie verändert.\n\nÜBE\nHöre den ganzen Song, ohne Bass, nur den Bass oder mit den vom Programm gespielten Noten. Verlangsame bis auf 40 %, ohne die Tonart zu ändern, wiederhole die schwierigen Takte und schalte das Metronom ein, das dem echten Tempo des Songs folgt.\n\nKORRIGIERE UND DRUCKE\nDie Analyse ist nicht unfehlbar: Die unsichersten Noten sind orange. Du korrigierst sie durch Ziehen in der Notenzeile oder Tabulatur und hörst den Takt sofort noch einmal. Danach druckst du die Noten oder speicherst sie als PDF.\n\nAUCH AUF DEM HANDY\nMit der kostenlosen App für Android, die optional und auf der Website des Programms erhältlich ist, nimmst du die am PC vorbereiteten Songs mit, samt Noten und Übungswerkzeugen.\n\nALLES BLEIBT AUF DEINEM PC\nKein Konto, keine Werbung, keine Telemetrie. Das Programm stellt keine Verbindung zum Internet her: Songs, Noten und Korrekturen bleiben in deinem Ordner Dokumente.\n\nWAS ES NICHT KANN\nEs erkennt eine Note auf einmal: Bassakkorde, Slap, Slides und abgedämpfte Noten werden nicht geschrieben. Die Stimmung ist die normale viersaitige (E, A, D, G). Das Ergebnis hängt vom Song ab: Prüfe es, bevor du dich darauf verlässt. BassTrainer enthält keine Songs: Verwende nur Aufnahmen, zu deren Nutzung du berechtigt bist.\n\nWAS DU BRAUCHST\nWindows 10 (Version 1809) oder Windows 11 mit 64 Bit und etwa 8 GB freien Speicherplatz. Eine neuere NVIDIA-Grafikkarte mit mindestens 4 GB Speicher macht die Analyse viel schneller, meist wenige Minuten pro Song; ohne sie kann ein Song eine halbe Stunde oder länger dauern.\n\n- Trennt den Bass von den anderen Instrumenten eines Songs.\n- Schreibt die Noten als Notenzeile und Tabulatur.\n- Die Noten laufen im Takt zur Musik.\n- Nimm den Bass heraus und spiele dazu oder höre nur den Bass.\n- Geschwindigkeit von 40 % bis 120 % ohne Änderung der Tonart.\n- Wiederholung der Takte, die du auswählst.\n- Metronom, das dem echten Tempo des Songs folgt.\n- Notenkorrektur mit Maus und Tastatur, sofort wieder anhörbar.\n- Unsichere Noten in Orange.\n- Drucken und Speichern als PDF.\n- Import ganzer Ordner.\n- Liste mit Suche, Filtern und Sortierung.\n- Kostenlose App für Android, um deine Songs mitzunehmen.\n- Funktioniert ohne Internet, ohne Konto, ohne Telemetrie.\n- Oberfläche und Anleitung in acht Sprachen.\n- Sicherheitsupdates für 5 Jahre ab Erscheinen dieser Version."
+      },
+      "zh": {
+        "short": "从你的歌曲中分离贝斯，写出乐谱，并与音乐同步播放。",
+        "full": "靠听来学一条贝斯线很费时间，而合适的乐谱往往找不到。BassTrainer 从你已有的音频文件出发：聆听歌曲，将贝斯与其他乐器分离，写出五线谱和四线谱，然后随音乐同步滚动显示。\n\n导入你的歌曲\n拖入一个文件或整个文件夹：mp3、wav、flac、m4a、aac、ogg、opus 和 wma。分析使用在你电脑上运行的人工智能模型。歌曲保存在列表中，可搜索、筛选和排序，原始文件永远不会被修改。\n\n练习\n可以听完整歌曲、去除贝斯、只听贝斯，或听由程序演奏的乐谱音符。最慢可降至 40% 而不改变音高，重复困难的小节，并打开跟随歌曲真实节奏的节拍器。\n\n修正和打印\n分析并非万无一失：最不确定的音符以橙色显示。在五线谱或四线谱上拖动即可修正，并立即重听该小节。然后可以打印乐谱或保存为 PDF。\n\n也能在手机上使用\n免费的 Android 应用为可选项，可在本程序的网站获取，让你随身携带在电脑上准备好的歌曲，以及乐谱和练习工具。\n\n一切都留在你的电脑上\n没有账户，没有广告，没有遥测。程序不连接互联网：歌曲、乐谱和修正都保存在你的“文档”文件夹中。\n\n它不能做什么\n它一次只识别一个音：贝斯和弦、击勾弦、滑音和闷音不会被写出。调弦为标准四弦（E、A、D、G）。结果因歌曲而异：请先核对再使用。BassTrainer 不包含歌曲：请只使用你有权使用的录音。\n\n系统要求\n64 位的 Windows 10（版本 1809）或 Windows 11，以及约 8 GB 的可用磁盘空间。较新的 NVIDIA 显卡（至少 4 GB 显存）可以大大加快分析，通常每首歌曲只需几分钟；如果没有，一首歌曲可能需要半小时甚至更久。\n\n- 将贝斯与歌曲中的其他乐器分离。\n- 写出五线谱和四线谱。\n- 乐谱随音乐同步滚动。\n- 去除贝斯并跟着弹奏，或只听贝斯。\n- 速度 40% 至 120%，不改变音高。\n- 重复你选择的小节。\n- 跟随歌曲真实节奏的节拍器。\n- 用鼠标和键盘修正音符，并立即重听。\n- 不确定的音符以橙色显示。\n- 打印并保存为 PDF。\n- 导入整个文件夹。\n- 列表支持搜索、筛选和排序。\n- 免费的 Android 应用，随身携带你的歌曲。\n- 无需联网，无需账户，没有遥测。\n- 界面和指南支持八种语言。\n- 自本版本发布起提供 5 年安全更新。"
+      }
+    },
+    "images": {
+      "it": [
+        {
+          "src": "./assets/screens/BassTrainer-it-01.png",
+          "label": "Lo spartito del basso, a tempo con il brano"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-02.png",
+          "label": "Togli il basso e suonaci sopra"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-03.png",
+          "label": "Rallenta e ripeti le battute difficili"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-04.png",
+          "label": "Correggi le note trascinandole"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-05.png",
+          "label": "Importa i tuoi brani: l'analisi si fa sul tuo PC"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-06.png",
+          "label": "Stampa lo spartito o salvalo in PDF"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-07.png",
+          "label": "La guida spiega ogni funzione, in otto lingue"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-it-08.png",
+          "label": "Nessun account e nessun collegamento a Internet"
+        }
+      ],
+      "en": [
+        {
+          "src": "./assets/screens/BassTrainer-en-01.png",
+          "label": "Bass sheet music, in time with the song"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-02.png",
+          "label": "Remove the bass and play along"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-03.png",
+          "label": "Slow down and repeat the difficult bars"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-04.png",
+          "label": "Correct notes by dragging them"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-05.png",
+          "label": "Import your songs: the analysis runs on your PC"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-06.png",
+          "label": "Print the score or save it as a PDF"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-07.png",
+          "label": "The guide explains every feature, in eight languages"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-en-08.png",
+          "label": "No account and no Internet connection"
+        }
+      ],
+      "es": [
+        {
+          "src": "./assets/screens/BassTrainer-es-01.png",
+          "label": "La partitura del bajo, a tiempo con la canción"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-02.png",
+          "label": "Quita el bajo y toca encima"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-03.png",
+          "label": "Ralentiza y repite los compases difíciles"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-04.png",
+          "label": "Corrige las notas arrastrándolas"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-05.png",
+          "label": "Importa tus canciones: el análisis se hace en tu PC"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-06.png",
+          "label": "Imprime la partitura o guárdala en PDF"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-07.png",
+          "label": "La guía explica cada función, en ocho idiomas"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-es-08.png",
+          "label": "Sin cuenta y sin conexión a Internet"
+        }
+      ],
+      "fr": [
+        {
+          "src": "./assets/screens/BassTrainer-fr-01.png",
+          "label": "La partition de basse, en rythme avec le morceau"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-02.png",
+          "label": "Enlevez la basse et jouez par-dessus"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-03.png",
+          "label": "Ralentissez et répétez les mesures difficiles"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-04.png",
+          "label": "Corrigez les notes en les faisant glisser"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-05.png",
+          "label": "Importez vos morceaux : l'analyse se fait sur votre PC"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-06.png",
+          "label": "Imprimez la partition ou enregistrez-la en PDF"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-07.png",
+          "label": "Le guide explique chaque fonction, en huit langues"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-fr-08.png",
+          "label": "Aucun compte et aucune connexion à Internet"
+        }
+      ],
+      "de": [
+        {
+          "src": "./assets/screens/BassTrainer-de-01.png",
+          "label": "Bassnoten im Takt zum Song"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-02.png",
+          "label": "Nimm den Bass heraus und spiele dazu"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-03.png",
+          "label": "Verlangsame und wiederhole schwierige Takte"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-04.png",
+          "label": "Korrigiere Noten einfach durch Ziehen"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-05.png",
+          "label": "Importiere deine Songs: Die Analyse läuft auf deinem PC"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-06.png",
+          "label": "Drucke die Noten oder speichere sie als PDF"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-07.png",
+          "label": "Die Anleitung erklärt jede Funktion, in acht Sprachen"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-de-08.png",
+          "label": "Kein Konto und keine Internetverbindung"
+        }
+      ],
+      "zh": [
+        {
+          "src": "./assets/screens/BassTrainer-zh-01.png",
+          "label": "贝斯谱与歌曲同步"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-02.png",
+          "label": "去除贝斯，跟着弹奏"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-03.png",
+          "label": "放慢速度，重复困难的小节"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-04.png",
+          "label": "拖动即可修正音符"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-05.png",
+          "label": "导入你的歌曲：分析在你的电脑上进行"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-06.png",
+          "label": "打印乐谱或保存为 PDF"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-07.png",
+          "label": "指南以八种语言介绍每项功能"
+        },
+        {
+          "src": "./assets/screens/BassTrainer-zh-08.png",
+          "label": "无需账户，无需连接互联网"
+        }
+      ]
+    }
   }
-]
+]
