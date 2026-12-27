@@ -1642,5 +1642,267 @@
         }
       ]
     }
+  },
+  {
+    "folder": "VideoMemoryMonitor",
+    "name": "VideoMemoryMonitor",
+    "page": "https://rvisc.github.io/VideoMemoryMonitor/",
+    "store": "https://apps.microsoft.com/detail/9MWTT8SMSFZK",
+    "translations": {
+      "it": {
+        "short": "Mostra quali programmi occupano la memoria della scheda video e permette di chiuderli per liberarla.",
+        "full": "Quando la memoria della scheda video (VRAM) è piena, giochi, programmi di grafica 3D e modelli di intelligenza artificiale rallentano o si bloccano. Capire chi la sta usando non è facile. VideoMemoryMonitor lo mostra subito: un elenco dei programmi, dal più pesante al più leggero, con la memoria che ciascuno occupa.\n\nSCOPRI CHI USA LA VRAM\nUna barra per ogni scheda video mostra quanta memoria è occupata e quanta è libera. Nell'elenco i processi dello stesso programma sono riuniti in una riga, che puoi aprire per vederli uno per uno. Cerca per nome, percorso o PID e leggi la riga di comando, utile per capire quale applicazione c'è dietro un nome generico.\n\nLIBERA MEMORIA\nSeleziona uno o più programmi e scegli: chiuderli normalmente, così possono chiederti di salvare, oppure terminarli subito. Il programma chiede sempre conferma, e i processi indispensabili a Windows non si possono terminare. Se ti serve una certa quantità di memoria, «Libera memoria» fa il conto: scrivi quanti GB vuoi e ti propone che cosa chiudere.\n\nTIENI D'OCCHIO LA MEMORIA\nUn grafico mostra gli ultimi 10 minuti, e una colonna il picco di ogni programma. Quando la memoria è quasi piena puoi ricevere una notifica con il nome del programma più pesante: la soglia la scegli tu. I programmi che non vuoi chiudere per sbaglio si proteggono con il tasto destro. Da lì si aprono anche le Proprietà del file e la ricerca del suo nome sul Web.\n\nSEMPRE A PORTATA DI MANO\nChiusa la finestra, resta attivo fra le icone nascoste accanto all'orologio. L'icona si riempie in proporzione alla memoria usata. Se vuoi, si avvia insieme a Windows.\n\nTUTTO RESTA SUL TUO PC\nNessun account, nessuna pubblicità, nessuna telemetria. Il programma non si collega a Internet e non registra quali programmi usi: li mostra e basta. «Cerca sul Web» apre il tuo browser, e solo quando lo scegli.\n\nCHE COSA NON FA\nNon aumenta la memoria della scheda video e non sceglie da solo che cosa chiudere: decidi tu. Con la chiusura forzata i dati non salvati vanno persi. Non chiede i permessi di amministratore, quindi alcuni programmi, come i servizi o quelli di un altro utente, non si possono terminare da qui. I valori vengono da Windows, e la loro somma può non coincidere con il totale.\n\nCHE COSA SERVE\nWindows 10 (versione 1809) o Windows 11 a 64 bit e una scheda video NVIDIA, AMD o Intel, anche integrata, con il suo driver. Non serve installare altro.\n\n- Mostra quali programmi usano la memoria della scheda video.\n- Elenco dal più pesante al più leggero, aggiornato ogni 2 secondi.\n- Una barra per ogni scheda video, con memoria occupata e libera.\n- «Libera memoria»: scrivi quanti GB ti servono e propone che cosa chiudere.\n- Grafico degli ultimi 10 minuti e picco di ogni programma.\n- Notifica quando la memoria è quasi piena, alla soglia che scegli.\n- Proprietà del file e ricerca sul Web con il tasto destro.\n- Funziona con schede NVIDIA, AMD e Intel.\n- Riunisce i processi dello stesso programma.\n- Mostra anche la RAM condivisa usata per la grafica.\n- Cerca per nome, percorso o PID.\n- Riga di comando visibile fermando il mouse sul nome.\n- Chiude i programmi normalmente o subito, sempre con una conferma.\n- Protegge i processi indispensabili a Windows e i programmi che scegli tu.\n- Icona accanto all'orologio che si riempie con la memoria usata.\n- Avvio con Windows, se lo vuoi.\n- Tema chiaro e scuro, come Windows.\n- Senza Internet, senza account, senza telemetria.\n- Interfaccia e guida in otto lingue.\n- Aggiornamenti di sicurezza per 5 anni dall'uscita di questa versione."
+      },
+      "en": {
+        "short": "Shows which programs are using your graphics card's memory and lets you close them to free it up.",
+        "full": "When the graphics card's memory (VRAM) is full, games, 3D graphics programs and artificial intelligence models slow down or freeze. Finding out what is using it is not easy. VideoMemoryMonitor shows you at once: a list of programs, from heaviest to lightest, with the memory each one takes up.\n\nSEE WHAT IS USING THE VRAM\nA bar for each graphics card shows how much memory is used and how much is free. In the list, the processes of the same program are gathered in one row, which you can expand to see them one by one. Search by name, path or PID, and read the command line to find out which application is behind a generic name.\n\nFREE UP MEMORY\nSelect one or more programs and choose: close them normally, so they can ask you to save, or end them immediately. The program always asks for confirmation, and processes that Windows cannot do without cannot be ended. If you need a certain amount of memory, \"Free up memory\" does the sums: enter how many GB you want and it suggests what to close.\n\nKEEP AN EYE ON THE MEMORY\nA chart shows the last 10 minutes, and a column shows the peak of each program. When the memory is almost full you can get a notification with the name of the heaviest program: you choose the threshold. Programs you do not want to close by mistake can be protected with a right-click. From there you can also open the file's Properties and search for its name on the web.\n\nALWAYS AT HAND\nWhen you close the window, it stays active among the hidden icons next to the clock. The icon fills up in proportion to the memory in use. If you like, it starts together with Windows.\n\nEVERYTHING STAYS ON YOUR PC\nNo account, no advertising, no telemetry. The program does not connect to the Internet and does not record which programs you use: it only shows them. \"Search the web\" opens your browser, and only when you choose it.\n\nWHAT IT DOES NOT DO\nIt does not increase the graphics card's memory and does not decide on its own what to close: you do. A forced end loses unsaved data. It does not ask for administrator rights, so some programs, such as services or those of another user, cannot be ended from here. The values come from Windows, and their sum may differ from the total.\n\nWHAT YOU NEED\n64-bit Windows 10 (version 1809) or Windows 11 and an NVIDIA, AMD or Intel graphics card, integrated ones included, with its driver. Nothing else needs to be installed.\n\n- Shows which programs use the graphics card's memory.\n- List from heaviest to lightest, updated every 2 seconds.\n- A bar for each graphics card, with used and free memory.\n- \"Free up memory\": enter how many GB you need and it suggests what to close.\n- Chart of the last 10 minutes and peak of each program.\n- Notification when the memory is almost full, at the threshold you choose.\n- File properties and web search with a right-click.\n- Works with NVIDIA, AMD and Intel cards.\n- Groups the processes of the same program.\n- Also shows the shared RAM used for graphics.\n- Search by name, path or PID.\n- Command line shown when you hover over a name.\n- Closes programs normally or immediately, always with a confirmation.\n- Protects the processes Windows cannot do without and the programs you choose.\n- Icon next to the clock that fills up with the memory in use.\n- Starts with Windows, if you want.\n- Light and dark theme, like Windows.\n- No Internet, no account, no telemetry.\n- Interface and help in eight languages.\n- Security updates for 5 years from the release of this version."
+      },
+      "es": {
+        "short": "Muestra qué programas ocupan la memoria de la tarjeta gráfica y permite cerrarlos para liberarla.",
+        "full": "Cuando la memoria de la tarjeta gráfica (VRAM) está llena, los juegos, los programas de gráficos 3D y los modelos de inteligencia artificial se ralentizan o se bloquean. Averiguar quién la está usando no es fácil. VideoMemoryMonitor lo muestra al instante: una lista de los programas, del más pesado al más ligero, con la memoria que ocupa cada uno.\n\nDESCUBRE QUIÉN USA LA VRAM\nUna barra para cada tarjeta gráfica muestra cuánta memoria está ocupada y cuánta está libre. En la lista, los procesos del mismo programa se reúnen en una fila, que puedes desplegar para verlos uno por uno. Busca por nombre, ruta o PID y lee la línea de comandos, útil para saber qué aplicación hay detrás de un nombre genérico.\n\nLIBERA MEMORIA\nSelecciona uno o varios programas y elige: cerrarlos normalmente, para que puedan pedirte que guardes, o finalizarlos de inmediato. El programa siempre pide confirmación, y los procesos indispensables para Windows no se pueden finalizar. Si necesitas una cantidad concreta de memoria, «Liberar memoria» hace las cuentas: escribe cuántos GB quieres y te propone qué cerrar.\n\nVIGILA LA MEMORIA\nUn gráfico muestra los últimos 10 minutos, y una columna, el máximo de cada programa. Cuando la memoria está casi llena puedes recibir una notificación con el nombre del programa más pesado: el umbral lo eliges tú. Los programas que no quieres cerrar por error se protegen con el botón derecho. Desde ahí también se abren las Propiedades del archivo y la búsqueda de su nombre en la Web.\n\nSIEMPRE A MANO\nAl cerrar la ventana, sigue activo entre los iconos ocultos, junto al reloj. El icono se llena en proporción a la memoria usada. Si quieres, se inicia con Windows.\n\nTODO SE QUEDA EN TU PC\nSin cuenta, sin publicidad y sin telemetría. El programa no se conecta a Internet ni registra qué programas usas: solo los muestra. «Buscar en la Web» abre tu navegador, y solo cuando tú lo eliges.\n\nQUÉ NO HACE\nNo aumenta la memoria de la tarjeta gráfica ni decide por su cuenta qué cerrar: lo decides tú. Con el cierre forzado se pierden los datos no guardados. No pide permisos de administrador, por lo que algunos programas, como los servicios o los de otro usuario, no se pueden finalizar desde aquí. Los valores proceden de Windows, y su suma puede no coincidir con el total.\n\nQUÉ NECESITAS\nWindows 10 (versión 1809) o Windows 11 de 64 bits y una tarjeta gráfica NVIDIA, AMD o Intel, también integrada, con su controlador. No hace falta instalar nada más.\n\n- Muestra qué programas usan la memoria de la tarjeta gráfica.\n- Lista del más pesado al más ligero, actualizada cada 2 segundos.\n- Una barra para cada tarjeta gráfica, con memoria ocupada y libre.\n- «Liberar memoria»: escribe cuántos GB necesitas y propone qué cerrar.\n- Gráfico de los últimos 10 minutos y máximo de cada programa.\n- Notificación cuando la memoria está casi llena, con el umbral que elijas.\n- Propiedades del archivo y búsqueda en la Web con el botón derecho.\n- Funciona con tarjetas NVIDIA, AMD e Intel.\n- Reúne los procesos del mismo programa.\n- Muestra también la RAM compartida usada para los gráficos.\n- Búsqueda por nombre, ruta o PID.\n- Línea de comandos visible al detener el ratón sobre el nombre.\n- Cierra los programas normalmente o de inmediato, siempre con confirmación.\n- Protege los procesos indispensables para Windows y los programas que tú elijas.\n- Icono junto al reloj que se llena con la memoria usada.\n- Inicio con Windows, si quieres.\n- Tema claro y oscuro, como Windows.\n- Sin Internet, sin cuenta, sin telemetría.\n- Interfaz y ayuda en ocho idiomas.\n- Actualizaciones de seguridad durante 5 años desde el lanzamiento de esta versión."
+      },
+      "fr": {
+        "short": "Montre quels programmes occupent la mémoire de la carte graphique et permet de les fermer pour la libérer.",
+        "full": "Quand la mémoire de la carte graphique (VRAM) est pleine, les jeux, les programmes de graphisme 3D et les modèles d'intelligence artificielle ralentissent ou se bloquent. Savoir qui l'utilise n'est pas facile. VideoMemoryMonitor le montre tout de suite : une liste des programmes, du plus lourd au plus léger, avec la mémoire occupée par chacun.\n\nDÉCOUVREZ QUI UTILISE LA VRAM\nUne barre pour chaque carte graphique montre la mémoire occupée et la mémoire libre. Dans la liste, les processus d'un même programme sont réunis sur une ligne, que vous pouvez développer pour les voir un par un. Cherchez par nom, chemin ou PID et lisez la ligne de commande, utile pour savoir quelle application se cache derrière un nom générique.\n\nLIBÉREZ DE LA MÉMOIRE\nSélectionnez un ou plusieurs programmes et choisissez : les fermer normalement, pour qu'ils puissent vous proposer d'enregistrer, ou les arrêter immédiatement. Le programme demande toujours confirmation, et les processus indispensables à Windows ne peuvent pas être arrêtés. S'il vous faut une certaine quantité de mémoire, « Libérer de la mémoire » fait le calcul : saisissez le nombre de Go voulus et il propose quoi fermer.\n\nSURVEILLEZ LA MÉMOIRE\nUn graphique montre les 10 dernières minutes, et une colonne le pic de chaque programme. Quand la mémoire est presque pleine, vous pouvez recevoir une notification avec le nom du programme le plus lourd : c'est vous qui choisissez le seuil. Les programmes que vous ne voulez pas fermer par erreur se protègent par un clic droit. On peut aussi y ouvrir les Propriétés du fichier et la recherche de son nom sur le Web.\n\nTOUJOURS À PORTÉE DE MAIN\nUne fois la fenêtre fermée, il reste actif parmi les icônes masquées, à côté de l'horloge. L'icône se remplit en proportion de la mémoire utilisée. Si vous le souhaitez, il démarre avec Windows.\n\nTOUT RESTE SUR VOTRE PC\nPas de compte, pas de publicité, pas de télémétrie. Le programme ne se connecte pas à Internet et n'enregistre pas quels programmes vous utilisez : il les montre, c'est tout. « Rechercher sur le Web » ouvre votre navigateur, et seulement quand vous le choisissez.\n\nCE QU'IL NE FAIT PAS\nIl n'augmente pas la mémoire de la carte graphique et ne choisit pas lui-même quoi fermer : c'est vous qui décidez. Avec la fermeture forcée, les données non enregistrées sont perdues. Il ne demande pas de droits d'administrateur : certains programmes, comme les services ou ceux d'un autre utilisateur, ne peuvent donc pas être arrêtés d'ici. Les valeurs proviennent de Windows, et leur somme peut différer du total.\n\nCE QU'IL FAUT\nWindows 10 (version 1809) ou Windows 11 en 64 bits et une carte graphique NVIDIA, AMD ou Intel, même intégrée, avec son pilote. Rien d'autre à installer.\n\n- Montre quels programmes utilisent la mémoire de la carte graphique.\n- Liste du plus lourd au plus léger, mise à jour toutes les 2 secondes.\n- Une barre pour chaque carte graphique, avec mémoire occupée et libre.\n- « Libérer de la mémoire » : saisissez le nombre de Go nécessaires et il propose quoi fermer.\n- Graphique des 10 dernières minutes et pic de chaque programme.\n- Notification quand la mémoire est presque pleine, au seuil que vous choisissez.\n- Propriétés du fichier et recherche sur le Web par un clic droit.\n- Fonctionne avec les cartes NVIDIA, AMD et Intel.\n- Réunit les processus d'un même programme.\n- Montre aussi la RAM partagée utilisée pour le graphisme.\n- Recherche par nom, chemin ou PID.\n- Ligne de commande visible en arrêtant la souris sur le nom.\n- Ferme les programmes normalement ou immédiatement, toujours avec une confirmation.\n- Protège les processus indispensables à Windows et les programmes que vous choisissez.\n- Icône à côté de l'horloge qui se remplit avec la mémoire utilisée.\n- Démarrage avec Windows, si vous le souhaitez.\n- Thème clair et sombre, comme Windows.\n- Sans Internet, sans compte, sans télémétrie.\n- Interface et aide en huit langues.\n- Mises à jour de sécurité pendant 5 ans à compter de la sortie de cette version."
+      },
+      "de": {
+        "short": "Zeigt, welche Programme den Speicher der Grafikkarte belegen, und lässt dich sie schließen, um ihn freizugeben.",
+        "full": "Wenn der Speicher der Grafikkarte (VRAM) voll ist, werden Spiele, 3D-Grafikprogramme und KI-Modelle langsam oder hängen sich auf. Herauszufinden, wer ihn nutzt, ist nicht leicht. VideoMemoryMonitor zeigt es sofort: eine Liste der Programme, vom größten zum kleinsten Verbrauch, mit dem Speicher, den jedes belegt.\n\nSIEH, WER DEN VRAM NUTZT\nEin Balken für jede Grafikkarte zeigt, wie viel Speicher belegt und wie viel frei ist. In der Liste stehen die Prozesse eines Programms in einer Zeile, die du aufklappen kannst, um sie einzeln zu sehen. Suche nach Name, Pfad oder PID und lies die Befehlszeile: So erkennst du, welche Anwendung hinter einem allgemeinen Namen steckt.\n\nGIB SPEICHER FREI\nWähle ein oder mehrere Programme aus und entscheide: normal schließen, damit sie dich ans Speichern erinnern können, oder sofort beenden. Das Programm fragt immer nach, und für Windows unverzichtbare Prozesse lassen sich nicht beenden. Brauchst du eine bestimmte Menge Speicher, rechnet „Speicher freigeben“ für dich: Gib ein, wie viele GB du möchtest, und du bekommst einen Vorschlag, was du schließen kannst.\n\nBEHALTE DEN SPEICHER IM BLICK\nEin Diagramm zeigt die letzten 10 Minuten, eine Spalte den Spitzenwert jedes Programms. Ist der Speicher fast voll, kannst du eine Benachrichtigung mit dem Namen des größten Programms erhalten: Die Schwelle wählst du. Programme, die du nicht versehentlich schließen möchtest, schützt du per Rechtsklick. Dort öffnest du auch die Eigenschaften der Datei und die Suche nach ihrem Namen im Web.\n\nIMMER GRIFFBEREIT\nSchließt du das Fenster, bleibt es bei den ausgeblendeten Symbolen neben der Uhr aktiv. Das Symbol füllt sich entsprechend dem belegten Speicher. Wenn du möchtest, startet es mit Windows.\n\nALLES BLEIBT AUF DEINEM PC\nKein Konto, keine Werbung, keine Telemetrie. Das Programm stellt keine Verbindung zum Internet her und zeichnet nicht auf, welche Programme du nutzt: Es zeigt sie nur an. „Im Web suchen“ öffnet deinen Browser, und nur, wenn du es wählst.\n\nWAS ES NICHT KANN\nEs vergrößert den Speicher der Grafikkarte nicht und entscheidet nicht selbst, was geschlossen wird: Das tust du. Beim erzwungenen Beenden gehen nicht gespeicherte Daten verloren. Es fordert keine Administratorrechte an, daher lassen sich manche Programme, etwa Dienste oder die eines anderen Benutzers, hier nicht beenden. Die Werte stammen von Windows, und ihre Summe kann vom Gesamtwert abweichen.\n\nWAS DU BRAUCHST\nWindows 10 (Version 1809) oder Windows 11 mit 64 Bit und eine Grafikkarte von NVIDIA, AMD oder Intel, auch integriert, mit ihrem Treiber. Mehr muss nicht installiert werden.\n\n- Zeigt, welche Programme den Speicher der Grafikkarte nutzen.\n- Liste vom größten zum kleinsten Verbrauch, alle 2 Sekunden aktualisiert.\n- Ein Balken für jede Grafikkarte, mit belegtem und freiem Speicher.\n- „Speicher freigeben“: Gib ein, wie viele GB du brauchst, und du bekommst einen Vorschlag.\n- Diagramm der letzten 10 Minuten und Spitzenwert jedes Programms.\n- Benachrichtigung bei fast vollem Speicher, ab der Schwelle, die du wählst.\n- Dateieigenschaften und Websuche per Rechtsklick.\n- Funktioniert mit Karten von NVIDIA, AMD und Intel.\n- Fasst die Prozesse eines Programms zusammen.\n- Zeigt auch den für Grafik genutzten gemeinsamen Arbeitsspeicher.\n- Suche nach Name, Pfad oder PID.\n- Befehlszeile sichtbar, wenn die Maus auf dem Namen ruht.\n- Schließt Programme normal oder sofort, immer mit Rückfrage.\n- Schützt für Windows unverzichtbare Prozesse und die Programme, die du auswählst.\n- Symbol neben der Uhr, das sich mit dem belegten Speicher füllt.\n- Start mit Windows, wenn du möchtest.\n- Helles und dunkles Design, wie Windows.\n- Ohne Internet, ohne Konto, ohne Telemetrie.\n- Oberfläche und Hilfe in acht Sprachen.\n- Sicherheitsupdates für 5 Jahre ab Erscheinen dieser Version."
+      },
+      "zh": {
+        "short": "显示哪些程序占用了显卡内存，并可关闭它们以释放显存。",
+        "full": "显卡内存（VRAM，即显存）占满时，游戏、3D 图形程序和人工智能模型会变慢甚至卡住，而要弄清是谁在占用并不容易。VideoMemoryMonitor 让你一目了然：按占用从高到低列出程序，并显示每个程序占用的显存。\n\n看清谁在使用显存\n每块显卡都有一个进度条，显示已用和可用的显存。列表中，同一程序的进程合并为一行，展开即可逐个查看。你可以按名称、路径或 PID 搜索，还可以查看命令行，了解通用名称背后到底是哪个应用。\n\n释放显存\n选择一个或多个程序，然后决定：正常关闭，让程序有机会提示你保存；或者立即结束。程序始终会请你确认，Windows 必需的进程则无法结束。如果你需要一定数量的显存，“释放显存”会替你计算：输入想要的 GB 数，它就会建议关闭哪些程序。\n\n随时掌握显存变化\n图表显示最近 10 分钟的变化，还有一列显示每个程序的峰值。显存快用满时，你可以收到通知，其中包含占用最多的程序：提醒的界限由你选择。不想误关的程序，可以通过右键单击加以保护。在同一菜单中，还可以打开文件的“属性”，或在网上搜索它的名称。\n\n随时可用\n关闭窗口后，它仍在时钟旁的隐藏图标中运行。图标会随显存占用而填充。如果你愿意，它可以随 Windows 启动。\n\n一切都留在你的电脑上\n没有账户，没有广告，没有遥测。程序不连接互联网，也不记录你使用了哪些程序：只是显示出来。“在网上搜索”会打开你的浏览器，而且仅在你选择它时才会打开。\n\n它不能做什么\n它不会增加显卡内存，也不会自行决定关闭什么：由你决定。强制结束会丢失未保存的数据。它不请求管理员权限，因此某些程序（例如服务或其他用户的程序）无法在此结束。数值来自 Windows，各项之和可能与总数不一致。\n\n系统要求\n64 位的 Windows 10（版本 1809）或 Windows 11，以及装有驱动程序的 NVIDIA、AMD 或 Intel 显卡（包括集成显卡）。无需安装其他内容。\n\n- 显示哪些程序正在使用显卡内存。\n- 列表按占用从高到低排列，每 2 秒更新一次。\n- 每块显卡一个进度条，显示已用和可用显存。\n- “释放显存”：输入需要的 GB 数，它会建议关闭哪些程序。\n- 最近 10 分钟的图表和每个程序的峰值。\n- 显存快用满时发出通知，界限由你选择。\n- 右键单击即可查看文件属性或在网上搜索。\n- 适用于 NVIDIA、AMD 和 Intel 显卡。\n- 将同一程序的进程合并显示。\n- 同时显示用于图形的共享内存。\n- 按名称、路径或 PID 搜索。\n- 鼠标停在名称上即可查看命令行。\n- 正常关闭或立即结束程序，始终需要确认。\n- 保护 Windows 必需的进程以及你选择的程序。\n- 时钟旁的图标随显存占用而填充。\n- 可选择随 Windows 启动。\n- 浅色和深色主题，与 Windows 一致。\n- 无需互联网，无需账户，没有遥测。\n- 界面和帮助支持八种语言。\n- 自本版本发布起提供 5 年安全更新。"
+      }
+    },
+    "images": {
+      "it": [
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-01.png",
+          "label": "Scopri chi occupa la memoria della scheda video"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-02.png",
+          "label": "Apri un programma e guarda ogni suo processo"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-03.png",
+          "label": "Chiudi un programma, sempre con una conferma"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-04.png",
+          "label": "Scrivi quanti GB ti servono: ti propone che cosa chiudere"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-05.png",
+          "label": "Una barra per ogni scheda video"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-06.png",
+          "label": "Cerca, seleziona e chiudi più programmi insieme"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-07.png",
+          "label": "Tema chiaro o scuro, come Windows"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-08.png",
+          "label": "La guida spiega ogni funzione, in otto lingue"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-it-09.png",
+          "label": "Nessun account e nessun collegamento a Internet"
+        }
+      ],
+      "en": [
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-01.png",
+          "label": "See what is using your graphics card's memory"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-02.png",
+          "label": "Open a program and look at each of its processes"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-03.png",
+          "label": "Close a program, always with a confirmation"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-04.png",
+          "label": "Enter how many GB you need: it suggests what to close"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-05.png",
+          "label": "A bar for each graphics card"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-06.png",
+          "label": "Search, select and close several programs at once"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-07.png",
+          "label": "Light or dark theme, like Windows"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-08.png",
+          "label": "The help explains every feature, in eight languages"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-en-09.png",
+          "label": "No account and no Internet connection"
+        }
+      ],
+      "es": [
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-01.png",
+          "label": "Descubre quién ocupa la memoria de la tarjeta gráfica"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-02.png",
+          "label": "Abre un programa y mira cada uno de sus procesos"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-03.png",
+          "label": "Cierra un programa, siempre con confirmación"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-04.png",
+          "label": "Escribe cuántos GB necesitas: te propone qué cerrar"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-05.png",
+          "label": "Una barra para cada tarjeta gráfica"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-06.png",
+          "label": "Busca, selecciona y cierra varios programas a la vez"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-07.png",
+          "label": "Tema claro u oscuro, como Windows"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-08.png",
+          "label": "La ayuda explica cada función, en ocho idiomas"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-es-09.png",
+          "label": "Sin cuenta y sin conexión a Internet"
+        }
+      ],
+      "fr": [
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-01.png",
+          "label": "Découvrez qui occupe la mémoire de la carte graphique"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-02.png",
+          "label": "Ouvrez un programme et voyez chacun de ses processus"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-03.png",
+          "label": "Fermez un programme, toujours avec une confirmation"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-04.png",
+          "label": "Indiquez combien de Go il vous faut : il propose quoi fermer"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-05.png",
+          "label": "Une barre pour chaque carte graphique"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-06.png",
+          "label": "Cherchez, sélectionnez et fermez plusieurs programmes à la fois"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-07.png",
+          "label": "Thème clair ou sombre, comme Windows"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-08.png",
+          "label": "L'aide explique chaque fonction, en huit langues"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-fr-09.png",
+          "label": "Pas de compte et pas de connexion à Internet"
+        }
+      ],
+      "de": [
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-01.png",
+          "label": "Sieh, wer den Speicher der Grafikkarte belegt"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-02.png",
+          "label": "Klapp ein Programm auf und sieh jeden seiner Prozesse"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-03.png",
+          "label": "Schließ ein Programm, immer mit Rückfrage"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-04.png",
+          "label": "Gib ein, wie viele GB du brauchst: Du bekommst einen Vorschlag"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-05.png",
+          "label": "Ein Balken für jede Grafikkarte"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-06.png",
+          "label": "Suche, wähle und schließe mehrere Programme auf einmal"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-07.png",
+          "label": "Helles oder dunkles Design, wie Windows"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-08.png",
+          "label": "Die Hilfe erklärt jede Funktion, in acht Sprachen"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-de-09.png",
+          "label": "Kein Konto und keine Verbindung zum Internet"
+        }
+      ],
+      "zh": [
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-01.png",
+          "label": "看清谁在占用显卡内存"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-02.png",
+          "label": "展开程序，查看它的每个进程"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-03.png",
+          "label": "关闭程序，始终先确认"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-04.png",
+          "label": "输入需要多少 GB：它会建议关闭哪些程序"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-05.png",
+          "label": "每块显卡一个进度条"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-06.png",
+          "label": "搜索、选择并一次关闭多个程序"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-07.png",
+          "label": "浅色或深色主题，与 Windows 一致"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-08.png",
+          "label": "帮助以八种语言介绍每项功能"
+        },
+        {
+          "src": "./assets/screens/VideoMemoryMonitor-zh-09.png",
+          "label": "无需账户，无需连接互联网"
+        }
+      ]
+    }
   }
 ]
